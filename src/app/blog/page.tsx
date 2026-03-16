@@ -134,7 +134,7 @@ export default function BlogPage() {
       {/* 页脚 */}
       <footer className="py-8 px-6 border-t border-slate-200 dark:border-slate-800">
         <div className="max-w-6xl mx-auto text-center text-sm text-slate-400 dark:text-slate-500">
-          <p>© {new Date().getFullYear()} Your Name. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Helina. All rights reserved.</p>
           <p className="mt-2">Made with ❤️ using Next.js</p>
         </div>
       </footer>

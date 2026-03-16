@@ -40,10 +40,10 @@ export default function AboutPage() {
               </div>
             </div>
 
-            {/* 名字和简介 */}
-            <h1 className="text-3xl font-bold mb-2 text-slate-800 dark:text-slate-200">
-              Your Name
-            </h1>
+          {/* 名字和简介 */}
+          <h1 className="text-3xl font-bold mb-2 text-slate-800 dark:text-slate-200">
+            Helina
+          </h1>
             <p className="text-lg text-slate-500 dark:text-slate-400 mb-4">
               Full Stack Developer & Designer
             </p>
@@ -154,7 +154,7 @@ export default function AboutPage() {
       {/* 页脚 */}
       <footer className="py-8 px-6 border-t border-slate-200 dark:border-slate-800">
         <div className="max-w-6xl mx-auto text-center text-sm text-slate-400 dark:text-slate-500">
-          <p>© {new Date().getFullYear()} Your Name. All rights reserved.</p>
+          <p>© {new Date().getFullYear()} Helina. All rights reserved.</p>
           <p className="mt-2">Made with ❤️ using Next.js</p>
         </div>
       </footer>
